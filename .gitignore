@@ -13,6 +13,10 @@
 # testing
 /coverage
 
+# drizzle migrations (generated files)
+# remove this line if you want to commit migrations to version control
+/drizzle
+
 # next.js
 /.next/
 /out/
